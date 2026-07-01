@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="AnchorPane" stylesheets="@Difficulty.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tictactoe.DifficultyController">
+   <children>
+      <Pane layoutX="70.0" layoutY="60.0" prefHeight="480.0" prefWidth="660.0">
+         <children>
+            <Label layoutX="25.0" layoutY="10.0" text="TIC">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="70.0" layoutY="10.0" text="TAC" textFill="#c5001a">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="125.0" layoutY="10.0" text="TOE">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <Label id="text" layoutX="162.0" layoutY="454.0" opacity="0.8" text="Copyright © 2024">
+               <font>
+                  <Font name="Segoe UI" size="15.0" />
+               </font>
+            </Label>
+            <Label id="text" layoutX="397.0" layoutY="454.0" opacity="0.8" text="All Right Reserved">
+               <font>
+                  <Font name="Segoe UI" size="15.0" />
+               </font>
+            </Label>
+            <Pane id="Button" layoutX="50.0" layoutY="140.0" onMouseClicked="#Round1" prefHeight="200.0" prefWidth="170.0">
+               <children>
+                  <Pane id="LowerPane" layoutY="106.0" prefHeight="100.0" prefWidth="170.0">
+                     <children>
+                        <Label layoutX="37.0" layoutY="14.0" text="Round 1" textFill="WHITE">
+                           <font>
+                              <Font name="Segoe UI Black" size="24.0" />
+                           </font>
+                        </Label>
+                        <FontAwesomeIcon fill="WHITE" layoutX="40.0" layoutY="71.0" size="2em" text="" />
+                        <FontAwesomeIcon fill="#002c54" layoutX="73.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="2.0" text="" />
+                        <FontAwesomeIcon fill="#002c54" layoutX="106.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="2.0" text="" />
+                     </children>
+                  </Pane>
+                  <ImageView fitHeight="100.0" fitWidth="99.0" layoutX="35.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@EasyLevel.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Pane>
+            <Pane id="Button" layoutX="250.0" layoutY="140.0" onMouseClicked="#Round2" prefHeight="200.0" prefWidth="170.0">
+               <children>
+                  <Pane id="LowerPane" layoutY="106.0" prefHeight="100.0" prefWidth="170.0">
+                     <children>
+                        <Label layoutX="37.0" layoutY="14.0" text="Round 2" textFill="WHITE">
+                           <font>
+                              <Font name="Segoe UI Black" size="24.0" />
+                           </font>
+                        </Label>
+                        <FontAwesomeIcon fill="WHITE" layoutX="40.0" layoutY="71.0" size="2em" text="" />
+                        <FontAwesomeIcon fill="WHITE" layoutX="73.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="0.0" text="" />
+                        <FontAwesomeIcon fill="#002c54" layoutX="106.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="2.0" text="" />
+                     </children>
+                  </Pane>
+                  <ImageView fitHeight="100.0" fitWidth="99.0" layoutX="35.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@MediumLevel.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Pane>
+            <Pane id="Button" layoutX="450.0" layoutY="140.0" onMouseClicked="#Round3" prefHeight="200.0" prefWidth="170.0">
+               <children>
+                  <Pane id="LowerPane" layoutY="106.0" prefHeight="100.0" prefWidth="170.0">
+                     <children>
+                        <Label layoutX="37.0" layoutY="14.0" text="Round 3" textFill="WHITE">
+                           <font>
+                              <Font name="Segoe UI Black" size="24.0" />
+                           </font>
+                        </Label>
+                        <FontAwesomeIcon fill="WHITE" layoutX="40.0" layoutY="71.0" size="2em" text="" />
+                        <FontAwesomeIcon fill="WHITE" layoutX="73.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="0.0" text="" />
+                        <FontAwesomeIcon fill="WHITE" layoutX="106.0" layoutY="71.0" size="2em" stroke="WHITE" strokeWidth="0.0" text="" />
+                     </children>
+                  </Pane>
+                  <ImageView fitHeight="100.0" fitWidth="99.0" layoutX="35.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@HardLevel.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Pane>
+            <FontAwesomeIcon id="Return" layoutX="55.0" layoutY="85.0" onMouseClicked="#Return" size="3em" text="" />
+            <Label id="text" layoutX="295.0" layoutY="452.0" opacity="0.9" styleClass="text" stylesheets="@TicTacToe.css" text="Tic Tac Toe" textFill="#720000">
+               <font>
+                  <Font name="Segoe UI Bold Italic" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

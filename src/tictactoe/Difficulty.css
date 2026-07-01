@@ -1,0 +1,51 @@
+.AnchorPane
+{
+    -fx-background-color: #002C54;
+}
+
+Pane
+{
+    -fx-background-color: #FDF6F6;
+}
+
+.button
+{
+    -fx-background-color: #FDF6F6;
+    -fx-border-color: #002C54;
+    -fx-border-radius: 20;
+}
+
+#Button
+{
+    -fx-border-radius: 30;
+    -fx-border-width: 1;
+    -fx-border-color: #002C54;
+}
+
+#LowerPane
+{
+    -fx-border-radius: 0 0 30 30;
+    -fx-border-width: 1;
+    -fx-background-color: #002C54;
+    -fx-background-radius: 0 0 30 30;
+    -fx-border-color: #002C54;
+}
+
+#Button:hover
+{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+#text:hover
+{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+#Return:hover
+{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-fill: #c5001a;
+}

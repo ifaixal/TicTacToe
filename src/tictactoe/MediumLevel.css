@@ -1,0 +1,62 @@
+.AnchorPane
+{
+    -fx-background-color: #002C54;
+}
+
+.pane
+{
+    -fx-background-color: #FDF6F6;
+}
+
+.button
+{
+    -fx-background-radius: 0;
+    -fx-background-color: #002C54;
+    -fx-border-color: white;
+    -fx-border-width: 1;
+}
+
+#TopLeft
+{
+    -fx-background-radius: 20 0 0 0;
+    -fx-border-radius: 20 0 0 0;
+}
+
+#TopRight
+{
+    -fx-background-radius: 0 20 0 0;
+    -fx-border-radius: 0 20 0 0;
+    
+}
+
+#Middle
+{
+    /*-fx-background-color: #5edb67;*/
+    
+}
+
+#BottomLeft
+{
+    -fx-background-radius: 0 0 0 20;
+    -fx-border-radius: 0 0 0 20;
+}
+
+#BottomRight
+{
+    -fx-border-radius: 0 0 20 0;
+    -fx-background-radius: 0 0 20 0;
+/*    -fx-background-color: #5edb67;*/
+}
+
+#text:hover
+{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+#Return:hover
+{
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-fill: #c5001a;
+}

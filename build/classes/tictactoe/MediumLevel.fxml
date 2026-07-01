@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="AnchorPane" stylesheets="@MediumLevel.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="tictactoe.MediumLevelController">
+   <children>
+      <Pane layoutX="70.0" layoutY="60.0" prefHeight="480.0" prefWidth="660.0" styleClass="pane">
+         <children>
+            <FlowPane layoutX="205.0" layoutY="115.0" prefHeight="250.0" prefWidth="250.0">
+               <children>
+                  <Button id="TopLeft" fx:id="first" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" styleClass="win" />
+                  <Button fx:id="second" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="third" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button id="TopRight" fx:id="four" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="five" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="six" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" styleClass="win" />
+                  <Button fx:id="seven" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="eight" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="nine" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="ten" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="eleven" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" styleClass="win" />
+                  <Button fx:id="twelve" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button id="BottomLeft" fx:id="thirteen" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="fourteen" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button fx:id="fifteen" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" />
+                  <Button id="BottomRight" fx:id="sixteen" mnemonicParsing="false" onMouseClicked="#SetUpButton" prefHeight="62.0" prefWidth="62.0" styleClass="win" />
+               </children>
+            </FlowPane>
+            <Label layoutX="25.0" layoutY="10.0" text="TIC">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="70.0" layoutY="10.0" text="TAC" textFill="#c5001a">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="125.0" layoutY="10.0" text="TOE">
+               <font>
+                  <Font name="Segoe UI Black" size="24.0" />
+               </font>
+            </Label>
+            <FontAwesomeIcon id="Return" layoutX="55.0" layoutY="85.0" onMouseClicked="#Return" size="3em" text="" />
+            <Label id="text" layoutX="397.0" layoutY="454.0" opacity="0.8" text="All Right Reserved">
+               <font>
+                  <Font name="Segoe UI" size="15.0" />
+               </font>
+            </Label>
+            <Label id="text" layoutX="162.0" layoutY="454.0" opacity="0.8" text="Copyright © 2024">
+               <font>
+                  <Font name="Segoe UI" size="15.0" />
+               </font>
+            </Label>
+            <FontAwesomeIcon id="Return" fill="#720000" layoutX="312.0" layoutY="425.0" onMouseClicked="#Restart" size="3em" text="" />
+            <FontAwesomeIcon id="Return" layoutX="50.0" layoutY="252.0" onMouseClicked="#PreviousLevel" size="3em" text="" />
+            <FontAwesomeIcon id="Return" layoutX="596.0" layoutY="252.0" onMouseClicked="#nextLevel" rotate="180.0" size="3em" text="" />
+            <Label id="text" layoutX="295.0" layoutY="452.0" opacity="0.9" styleClass="text" stylesheets="@TicTacToe.css" text="Tic Tac Toe" textFill="#720000">
+               <font>
+                  <Font name="Segoe UI Bold Italic" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
